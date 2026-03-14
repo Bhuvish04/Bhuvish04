@@ -1,16 +1,92 @@
-## Hi there 👋
+# Hi, I'm Bhuvish Mahadeva 👋
 
-<!--
-**Bhuvish04/Bhuvish04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science & Cybersecurity Student at Iowa State University  
+🔐 Cybersecurity | Cloud | Software Engineering  
+📍 Ames, Iowa, USA  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+I'm a Computer Science student focused on **cybersecurity, cloud infrastructure, and software engineering**.  
+I enjoy building security tools, analyzing network traffic, and developing scalable backend systems.
+
+Currently interested in:
+
+- Cyber Threat Detection
+- Cloud Security
+- Penetration Testing
+- Security Automation
+- Distributed Systems
+
+---
+
+## 🛠 Tech Stack
+
+### Programming
+Python • Java • C/C++ • JavaScript • React • HTML/CSS
+
+### Cloud & Infrastructure
+AWS (EC2, S3, IAM, Lambda, CloudWatch)  
+Azure • GCP  
+Linux Administration (Ubuntu, CentOS)  
+VMware • Proxmox
+
+### Security & Networking
+Kali Linux • Metasploit • Nessus  
+Wireshark • Zeek • Wazuh  
+MISP • Splunk  
+TCP/IP • DNS • SSH • HTTP
+
+### Databases
+SQL • Relational Database Design
+
+---
+
+## 💻 Professional Experience
+
+### Cyber Security Analyst Intern — Shadowfax
+- Built **Python-based phishing and threat detection tools**
+- Automated IOC extraction processing **200+ alerts/month**
+- Integrated threat intelligence from **MISP, PhishTool, Wazuh, Zeek**
+- Reduced incident response time by **40%**
+
+### Software Engineering Intern — Iowa State University
+- Built backend systems for **fire panel monitoring servers**
+- Developed **real-time monitoring systems**
+- Optimized SQL databases improving query performance by **25%**
+- Built **Java/JavaFX visualization systems**
+
+---
+
+## 🔬 Projects
+
+### Hospital Network Penetration Testing Lab
+- Performed penetration testing using **Nmap, Nikto, Metasploit**
+- Exploited vulnerabilities like **MS17-010 and weak SSH configurations**
+- Delivered **technical and executive security reports**
+
+### Automated Brand Threat Detection System
+- Built Python system detecting **phishing & typo-squatted domains**
+- Integrated **WHOIS, DNS, AbuseIPDB**
+- Detected **200+ malicious domains**
+
+
+## 🎯 Currently Learning
+
+- Advanced Cloud Security
+- AWS Security Architecture
+- Detection Engineering
+- Malware Analysis
+
+---
+
+## 🌐 Connect With Me
+
+📧 bhuvish@iastate.edu  
+🔗 LinkedIn: https://linkedin.com/bhuvish-mahadeva  
+💻 GitHub: https://github.com/Bhuvish04
+
+---
+
+⭐ Always interested in collaborating on **security tools, cloud projects, and open-source cybersecurity research.**
