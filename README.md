@@ -61,6 +61,15 @@ SQL • Relational Database Design
 
 ## 🔬 Projects
 
+### SIEM Log Analyzer 
+Built a full-stack Security Information & Event Management (SIEM) system from scratch.
+
+- Developed a real-time log ingestion engine supporting Syslog, Apache/Nginx, JSON, and Windows Event Log formats
+- Implemented a rule-based threat detection engine with 9 built-in detection rules (SSH brute force, SQL injection, malware execution, data exfiltration, and more)
+- Built anomaly detection to automatically flag IP burst activity (>10 events/30s)
+- Designed full incident management with MITRE ATT&CK mapping, timeline tracking, and status lifecycle
+- Integrated WebSockets for live alert streaming to a React dashboard
+
 ### Hospital Network Penetration Testing Lab
 - Performed penetration testing using **Nmap, Nikto, Metasploit**
 - Exploited vulnerabilities like **MS17-010 and weak SSH configurations**
