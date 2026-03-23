@@ -64,7 +64,8 @@ SQL • Relational Database Design
 ### AWS Honeypot & Threat Detection Pipeline
 Built a full attack detection pipeline on AWS — deployed Cowrie SSH honeypot and OpenCanary to lure attackers, shipped logs via Filebeat to Elasticsearch, and visualized everything in a Grafana dashboard.
 
-– Within hours of going live, automated scanners discovered the honeypot. Over 4 days, captured 737 events from real threat actors — including a single IP delivering 477 brute-force attempts and a Microsoft Azure-based attacker.
+– Within hours of going live, automated scanners discovered the honeypot. Over 4 days, captured 737 events from real threat actors 
+— including a single IP delivering 477 brute-force attempts and a Microsoft Azure-based attacker.
 – Key findings mapped to MITRE ATT&CK: T1110 (Brute Force), T1046 (Network Scanning), T1078 (Valid Accounts).
 
 ### SIEM Log Analyzer 
