@@ -100,7 +100,7 @@ Built a full-stack Security Information & Event Management (SIEM) system from sc
 ## 🌐 Connect With Me
 
 📧 bhuvish@iastate.edu  
-🔗 LinkedIn: https://linkedin.com/bhuvish-mahadeva  
+🔗 LinkedIn: https://linkedin.com/in/bhuvish-mahadeva  
 💻 GitHub: https://github.com/Bhuvish04
 
 ---
