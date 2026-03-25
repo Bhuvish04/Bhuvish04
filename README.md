@@ -1,12 +1,12 @@
 # Hi, I'm Bhuvish Mahadeva 👋
 
-🎓 Computer Science & Cybersecurity Student at Iowa State University  
-🔐 Cybersecurity | Cloud | Software Engineering  
-📍 Ames, Iowa, USA  
+ Computer Science & Cybersecurity Student at Iowa State University  
+ Cybersecurity | Cloud | Software Engineering  
+ Ames, Iowa, USA  
 
 ---
 
-## 🚀 About Me
+## About Me
 
 I'm a Computer Science student focused on **cybersecurity, cloud infrastructure, and software engineering**.  
 I enjoy building security tools, analyzing network traffic, and developing scalable backend systems.
@@ -21,7 +21,7 @@ Currently interested in:
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### Programming
 Python • Java • C/C++ • JavaScript • React • HTML/CSS
@@ -43,7 +43,7 @@ SQL • Relational Database Design
 
 ---
 
-## 💻 Professional Experience
+##  Professional Experience
 
 ### Cyber Security Analyst Intern — Shadowfax
 - Built **Python-based phishing and threat detection tools**
@@ -59,7 +59,7 @@ SQL • Relational Database Design
 
 ---
 
-## 🔬 Projects
+##  Projects
 
 ### AWS Honeypot & Threat Detection Pipeline
 Built a full attack detection pipeline on AWS — deployed Cowrie SSH honeypot and OpenCanary to lure attackers, shipped logs via Filebeat to Elasticsearch, and visualized everything in a Grafana dashboard.
@@ -88,7 +88,7 @@ Built a full-stack Security Information & Event Management (SIEM) system from sc
 - Detected **200+ malicious domains**
 
 
-## 🎯 Currently Learning
+##  Currently Learning
 
 - Advanced Cloud Security
 - AWS Security Architecture
@@ -97,7 +97,7 @@ Built a full-stack Security Information & Event Management (SIEM) system from sc
 
 ---
 
-## 🌐 Connect With Me
+##  Connect With Me
 
 📧 bhuvish@iastate.edu  
 🔗 LinkedIn: https://linkedin.com/in/bhuvish-mahadeva  
