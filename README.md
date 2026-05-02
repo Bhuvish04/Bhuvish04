@@ -1,4 +1,4 @@
-# Hi, I'm Bhuvish Mahadeva 👋
+# Hi, I'm Bhuvish Mahadeva 
 
  Computer Science & Cybersecurity Student at Iowa State University  
  Cybersecurity | Cloud | Software Engineering  
